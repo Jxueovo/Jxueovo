@@ -10,10 +10,10 @@ I build AI tools for research and academic writing and share my scientific illus
 
 [科研绘图笔记 · Scientific illustration on Xiaohongshu](https://www.xiaohongshu.com/user/profile/56fbe6b84775a7324e22ad0d)
 
-## TCM-Med-Polish
+## [TCM-Med-Polish](https://github.com/Jxueovo/TCM-Med-Polish)
 
-An AI skill for polishing medical papers in Chinese and English, with a focus on research integrating traditional Chinese and Western medicine. It also supports Chinese-to-English translation and manuscript review.
+An open-source skill for editing medical manuscripts in Chinese and English, with a focus on integrative medicine. It also helps translate Chinese medical texts into English and flags terminology that needs author review.
 
-以中西医结合研究为特色，提供中英文医学论文润色、中译英与专业审校。
+一款面向中西医结合研究的开源论文润色工具，支持中英文医学论文润色、医学中译英与专业审校。可用单文件指南在 AI 对话中试用，也可安装完整版 Skill。
 
-*Preparing for the first public release. · 首次公开发布筹备中。*
+[项目主页 · Repository](https://github.com/Jxueovo/TCM-Med-Polish) · [下载 v1.0.0 · Downloads](https://github.com/Jxueovo/TCM-Med-Polish/releases/tag/v1.0.0) · [25 组双语提示词 · Prompts](https://github.com/Jxueovo/TCM-Med-Polish/blob/main/PROMPTS.md)
